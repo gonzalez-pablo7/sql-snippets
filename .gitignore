@@ -1,0 +1,6 @@
+# sql-snippets (gonzalez-pablo7) local ignores
+dist/
+.idea/
+*.swo
+*.db
+*.sqlite
